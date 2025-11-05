@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blühende Akademie</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Acme&family=Kanit&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="./assets/sunflower.png"
+      type="image/x-icon"
+    />
+    <meta name="theme-color" content="#896C6C" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <h1 class="title" id="titel">Blühende Akademie</h1>
+      <select id="sprache">
+        <option value="de">🇩🇪</option>
+        <option value="tr">🇹🇷</option>
+      </select>
+    </header>
+
+    <main>
+      <p class="bismillah">بسم الله الرحمن الرحيم</p>
+
+      <section class="image-row">
+        <p id="erstefrage">
+          Wann hat der erste Mensch gescprochen? Wann geschrieben?
+        </p>
+        <div>
+          <dialog id="bild1dialog">
+            <p id="bild1erklaerung">
+              Ceste ceste 23 sene, Nebiler Nebisine inzal edilen, beşerin
+              gücünün yetemeyeceği bir ifade tarzına sahip mu'ciz olan, lafzi ve
+              nefsi kelam-ı ilahidir, ona Kur'an diyoruz. Kelam-ı nefsi,
+              mahlukat yoktu, kainat yoktu ama Allah yine Mütekellim-i
+              Ezeli'ydi. Mesela ben içimden birşey konuştum ama onu gizli
+              tuttum. Bir dahaki derste hangi konuyu gündem yapmak istediğim ile
+              ilgili birşeyler dedim. Ama kendimde konuştum, size duyurmadım.
+            </p>
+            <button onclick="document.getElementById('bild1dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/suhuf.jpg"
+            alt="Bild 1"
+            onclick="document.getElementById('bild1dialog').showModal()"
+          />
+
+          <dialog id="bild2dialog">
+            <p id="bild2erklaerung">
+              Beşer mukaddes kitaplara muhtaçtır. Aksi halde hiç bir problemini
+              halledemez. Onun için Allah ilk insanla beraber ilahi bir kısım
+              sayfalar göndermiştir. Bu sayfalar, malumat Hz.Adem aleyhisselam
+              tarafından yazılmış, tespit edilmiştir. Gökten kağıtlara yazılı
+              olarak değil. İlk insan Hz.Adem aleyhisselam ile beraber okuma,
+              öğretme, yetiştirme başlamıştır. Aynı Efendimize aleyhissalatu
+              vesselam Kur'an'ın indirilmesi gibi.
+            </p>
+            <button onclick="document.getElementById('bild2dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/oldest-script.jpg"
+            alt="Bild 2"
+            onclick="document.getElementById('bild2dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <section class="image-row">
+        <p id="zweitefrage">Ein Allah oder viele Götter?</p>
+        <div>
+          <dialog id="bild3dialog">
+            <p id="bild3erklaerung">
+              Rivâyette var ki, "Âhirzamanda Allah Allah diyecek kalmaz."
+              <span dir="rtl"> لاَ يَعْلَمُ الْغَيْبَ إِلاَّ اللهُ </span>bunun
+              bir te'vili şu olmak gerektir ki: "Allah Allah Allah" deyip
+              zikreden tekyeler, zikirhâneler, medreseler kapanacak ve ezan ve
+              kàmet gibi şeâirde ismullah yerine başka isim konulacak demektir.
+              Yoksa, umum insanlar küfr-ü mutlaka düşecekler demek değildir.
+              Çünkü Allah'ı inkâr etmek, kâinatı inkâr etmek kadar akıldan
+              uzaktır. Umum değil, belki ekser insanlarda dahi vukuunu akıl
+              kabul etmez. Kâfirler Allah'ı inkâr etmiyorlar, yalnız sıfâtında
+              hatâ ediyorlar.
+            </p>
+            <button onclick="document.getElementById('bild3dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/myth.jpg"
+            alt="Bild 3"
+            onclick="document.getElementById('bild3dialog').showModal()"
+          />
+
+          <dialog id="bild4dialog">
+            <p id="bild4erklaerung">
+              <span dir="rtl"
+                >سُبْحَانَهُ وَتَعَالٰى عَمَّا يَقُولُونَ عُلُوًّا
+                كَبِيرًا</span
+              >
+              Münezzehtir O ve sonsuz yücelikte ve büyüklükte aşkındır onların
+              bu tür iddialarından.
+            </p>
+            <button onclick="document.getElementById('bild4dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/esmaul-husna.png"
+            alt="Bild 4"
+            onclick="document.getElementById('bild4dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <section class="image-row">
+        <p id="drittefrage">
+          Warum haben Menschen das Bedürfnis, etwas für den Schöpfer zu tun?
+        </p>
+        <div>
+          <dialog id="bild5dialog">
+            <p id="bild5erklaerung">
+              Hem meselâ, Sûre-i Rahmân'da tekrar edilen
+              <span dir="rtl">فَبِأَىِّ اٰلاَءِ رَبِّكُمَا تُكَذِّبَانِ</span>
+              âyeti ile Sûre-i Mürselât'ta
+              <span dir="rtl">وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ</span> âyeti,
+              cin ve nev-i beşerin, kâinatı kızdıran ve arz ve semâvâtı hiddete
+              getiren ve hilkat-ı âlemin neticelerini bozan ve haşmet-i
+              saltanat-ı İlâhiyeye karşı inkâr ve istihfafla mukabele eden küfür
+              ve küfranlarını ve zulümlerini ve bütün mahlûkatın hukuklarına
+              tecavüzlerini asırlara ve arz ve semâvâta tehditkârâne haykıran bu
+              iki âyet, böyle binler hakikatlerle alâkadar ve binler mesele
+              kuvvetinde olan bir ders-i umumîde binler defa tekrar edilse yine
+              lüzum var ve celâlli bir îcaz ve cemâlli bir i'câz-ı belâğattır.
+            </p>
+            <button onclick="document.getElementById('bild5dialog').close()">
+              Close
+            </button>
+          </dialog>
+
+          <img
+            src="assets/rituals-in-religions.png"
+            alt="Bild 5"
+            onclick="document.getElementById('bild5dialog').showModal()"
+          />
+
+          <dialog id="bild6dialog">
+            <p id="bild6erklaerung">
+              İnsanın, Rabb’iyle münasebetinde asıl olan mânâdır, özdür, ruhtur.
+              Fakat onları taşıyan da lâfızlardır, şekillerdir, kalıplardır.
+              Bundan dolayı, mutlaka o lâfızlara, kalıplara da dikkat
+              edilmelidir. Namaz bir insanî davranıştır. Kırk sene kemerbeste-i
+              ubûdiyet içinde o kapıda durursun ve namaz ancak o zaman inkişaf
+              eder. Namazın mahiyeti inkişaf ederse ne olur: Öyle bir ruh haleti
+              hâsıl olur ki, ölecek bile olsan namazını edâ etmeye çalışırsın.
+              Namazlaşırsın artık. Hz. Hubeyb’in şehid edilmeden önce bütün
+              teklifleri geri çevirip sadece namaz kılmak istemesini de bu
+              şekilde anlayabiliriz, artık namaz onun ruhuna mal olmuştur.
+            </p>
+            <button onclick="document.getElementById('bild6dialog').close()">
+              Close
+            </button>
+          </dialog>
+
+          <img
+            src="assets/namaz.jpg"
+            alt="Bild 6"
+            onclick="document.getElementById('bild6dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <!-- YouTube Video Bildschirmbreit -->
+      <section class="video-section">
+        <img
+          src="assets/angry birds_green bird_angry birds_green bird.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+
+        <iframe
+          src="https://www.youtube.com/embed/oGeCj61Y1SU?start=1400"
+          title="The proof of spontaneous emergence (Existence) | Evidences Of Tawheed (Oneness Of God) 2"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <!-- SimpleNote-Kanal kurzer Text -->
+      <section class="simplenote-section">
+        <p id="simplenote">
+          Willkommen in unserem SimpleNote-Kanal. Bleibe auf dem Laufenden und
+          erfahre mehr!
+        </p>
+        <a
+          href="https://app.simplenote.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="assets/angry birds_yellow bird_angry birds_yellow bird.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon"
+          />
+          <img src="./assets/redirect.jpg" alt="" width="30" height="30" />
+        </a>
+      </section>
+
+      <section class="text-section">
+        <p id="zumtranskript">
+          Lass uns eine kurze Abschnitt vom Transkript des Videos auf Deutsch
+          übersetzen!
+        </p>
+        <a
+          href="https://youtu.be/oGeCj61Y1SU?t=1400"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/blue bird_angry birds_blue bird_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <section class="text-section">
+        <p id="kahoot">Kahoot Zeit!</p>
+        <a
+          href="https://create.kahoot.it/share/kur-an-ve-resul-delili/5b54dd75-c0f0-4c3d-a523-7ec27d54ac0b"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/red bird_angry birds_angry birds_red bird.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <!-- Weitere Texte -->
+      <section class="text-section">
+        <p id="zurbuecher">
+          Sag ein Wort und finde es in deinem Telefon, wähl eine Abschnitt und
+          lies!
+        </p>
+        <a
+          href="https://pirlantaoku.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/black bird_black bird_angry birds_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <!-- Google Suche eingebettet -->
+      <section class="search-section">
+        <p id="suchefaehigkeit">
+          Recherchieren Sie es, wie unser Prophet aleyhissalatu vesselam(Friede
+          sei mit ihm) taegliche Gebeten macht!
+        </p>
+        <img
+          src="assets/72182_red bird_angry birds_red bird_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <script
+          async
+          src="https://cse.google.com/cse.js?cx=e118718434c194f57"
+        ></script>
+        <div class="gcse-search"></div>
+      </section>
+
+      <section class="text-section">
+        <img
+          src="assets/white bird_angry birds_white bird_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <p id="gebetuebung">Namaz Übung! Lies laut vor!</p>
+      </section>
+
+      <section class="text-section">
+        <img
+          src="assets/black bird_black bird_angry birds_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <p id="gebetauswendiglernen">
+          Zeit, ein Gebet auswendig zu lernen! Zusammen und 7 Mal in der Reihe
+          laut vorlesen!
+        </p>
+        <details class="dua-ezber noto-naskh-arabic-dua" dir="ltr">
+          <summary dir="rtl">
+            رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَاِسْرَافَنَا فِي اَمْرِنَا
+            وَثَبِّتْ اَقْدَامَنَا
+          </summary>
+          Rabbimiz! Günahlarımızı ve vazifemizde, işlerimizde gösterdiğimiz
+          taşkınlıkları bağışla; ayaklarımızı sabit kıl
+        </details>
+      </section>
+      <section class="text-section">
+        <p id="fazit">
+          Lass uns heute, was wir gefühlen haben, was wir
+          verstanden haben, was wir gedachten haben, was wir gelernt haben als einen kurzen Text im
+          Blog auf Deutsch oder auf Türkisch schreiben!
+        </p>
+        <a
+          href="https://blogbluehendeakademie.onrender.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/blue bird_angry birds_blue bird_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <p class="thanks-text">والحمد لله رب العالمين</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
